@@ -1,0 +1,7 @@
+cd ruta/al/repositorio
+git checkout main
+git pull
+git checkout -b nombre-de-tu-rama
+git push -u origin nombre-de-tu-rama
+git branch
+git branch -r
